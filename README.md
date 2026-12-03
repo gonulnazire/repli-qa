@@ -27,7 +27,7 @@ Ve tüm bunları **YZM301 Test & Eval Disiplini** ile birleştirir: **25 soruluk
 4. Kendi PR'ını aç! `.github/workflows/validate-pr.yml` seni deterministik olarak değerlendirecek, PR altına **otomatik geri bildirim yorumu** bırakacak ve tüm sert kapıları geçtiğinde merge sürecini tetikleyecektir.
 
 > **Referans Teslim Şablonu:** `odev/000000000-hackertubes-ornek/` klasörünü inceleyerek geçerli bir PR yapısını görebilirsin.  
-> **Çalışan Klip & Bekleme Döngüsü Örneği (`akademi-lab`):** [`examples/akademi-lab/`](examples/akademi-lab/) (100 klip, 13 kategori, transkriptler ve bekleme döngüsü — `python3 -m http.server 8000` ile hemen deneyebilirsin).
+> **Canlı Klip & Bekleme Döngüsü Örneği (`akademi-lab`):** **[seyyah.github.io/repli-qa](https://seyyah.github.io/repli-qa/)** · Kaynak: [`examples/akademi-lab/`](examples/akademi-lab/) (100 klip, 13 kategori, transkriptler ve bekleme döngüsü).
 
 ---
 

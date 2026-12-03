@@ -2,6 +2,10 @@
 
 Bu klasör, `xtatistix/akademi-lab` projesindeki deneysel **Recep Abiye Sor** klip arşivini (`100` orijinal klip, `13` kategori, MP4 videoları, TXT transkriptler, poster kareleri ve `soru-bekleme-dongusu.mp4`) içerir.
 
+## Canlı Demo (GitHub Pages)
+
+- **Canlı Adres:** [https://seyyah.github.io/repli-qa/](https://seyyah.github.io/repli-qa/)
+
 ## Yerelde Çalıştırma
 
 Repo kök dizininden:
