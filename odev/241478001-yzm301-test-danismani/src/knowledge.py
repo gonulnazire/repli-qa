@@ -272,7 +272,12 @@ TOPICS: tuple[Topic, ...] = (
     ),
     Topic(
         key="birim-mi-entegrasyon-mu",
-        keywords=("birim mi", "entegrasyon mu", "unit mi", "hangi test seviyesi"),
+        keywords=(
+            "birim mi", "entegrasyon mu", "unit mi", "hangi test seviyesi",
+            # Dogal ifadede araya "testi" giriyor; ilk eval kosusunda N14
+            # bu yuzden fallback'e dustu (bkz. README "Olcum iterasyonu").
+            "birim testi mi", "entegrasyon testi mi", "test seviyesi",
+        ),
         stance="acik-uclu",
         advice_title="Seviye seçimi: riskin nerede olduğuna bakar",
         advice_why=(

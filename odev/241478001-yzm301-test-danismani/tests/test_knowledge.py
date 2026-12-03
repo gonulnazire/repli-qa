@@ -36,6 +36,17 @@ class TestDetectTopic(unittest.TestCase):
         self.assertIsNone(topic)
         self.assertEqual(conf, 0.0)
 
+    def test_natural_phrasing_of_test_level_question_matches(self):
+        """Eval N14: en dogal ifade tabloya eslesmiyordu.
+
+        "Birim testi mi entegrasyon testi mi yazmaliyim?" sorusu
+        `birim mi` / `entegrasyon mu` kaliplariyla eslesmiyor, cunku araya
+        "testi" giriyor. Ilk eval kosusunda bu vaka fallback'e dustu.
+        """
+        topic, _ = detect_topic("Birim testi mi entegrasyon testi mi yazmalıyım?")
+        self.assertIsNotNone(topic)
+        self.assertEqual(topic.key, "birim-mi-entegrasyon-mu")
+
     def test_uppercase_turkish_still_matches(self):
         # Review Focus 2: naif .lower() bu girdiyi kacirirdi
         topic, _ = detect_topic("SINIR DEĞER ANALİZİ ŞART MI")
