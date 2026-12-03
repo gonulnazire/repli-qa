@@ -32,7 +32,7 @@ Eşikler `SPEC.md` §3'te, ölçümden **önce** sabitlenmiştir.
 | Fallback'e düşen vaka oranı | %37.8 |
 | Ortalama gecikme | 0.031 ms |
 | p95 gecikme | 0.071 ms |
-| En yüksek gecikme | 0.103 ms |
+| En yüksek gecikme | 0.105 ms |
 
 ## 3. Test tipine göre kırılım
 

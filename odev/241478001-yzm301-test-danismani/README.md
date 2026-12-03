@@ -39,7 +39,7 @@ cp .env.example .env
 # 2) Altın seti koş, ölçümü yap ve eval_report.md dosyasını yeniden üret.
 python3 eval.py
 
-# 3) Birim testlerin tamamını koş (71 test).
+# 3) Birim testlerin tamamını koş (75 test).
 python3 -m unittest discover -s tests -t .
 ```
 
@@ -49,6 +49,18 @@ Tek bir soruyu elle denemek için:
 python3 -c "import sys; sys.path.insert(0,'src'); import router, json; \
 print(json.dumps(router.route('sınır değer analizi gerekli mi'), ensure_ascii=False, indent=2))"
 ```
+
+### Arayüzü açmak
+
+Arayüz klip arşivini göreli yolla okur, bu yüzden sunucu **repo kökünden** çalışır:
+
+```bash
+# repo kökünde
+python3 -m http.server 8000
+# sonra: http://localhost:8000/odev/241478001-yzm301-test-danismani/index.html
+```
+
+`file://` ile açılmaz: tarayıcı yerel dosyalarda `fetch` isteğini engeller.
 
 ---
 
@@ -94,7 +106,7 @@ Eşikler [`SPEC.md`](SPEC.md) §3'te, **ölçümden önce** sabitlendi. Aşağı
 
 Altın set 37 vaka (`normal` 16, `boundary` 10, `adversarial` 8, `repeat` 3).
 Tip kırılımı: normal %100, boundary %70, adversarial %100, repeat %100.
-Birim test: **71/71 geçiyor**.
+Birim test: **75/75 geçiyor**.
 
 LLM katmanı bu koşuda **kapalıydı** (teslimde API anahtarı yok). Katmanın anahtarsız,
 timeout'ta, bozuk JSON'da ve halüsinasyonda güvenli fallback verdiği birim testlerle
@@ -126,16 +138,45 @@ kanıtıdır: anlamsal çıkarım ("negatif sayı gelince patlıyor"), yazım ha
 
 ---
 
+## Arayüz ve parite
+
+`index.html` + `src/router.js`, `SPEC.md` §1'in tanımladığı iki panelli ekranı kurar:
+solda tepki klibi ve bekleme döngüsü, sağda ders kural tablosundan gelen test
+önerisi, altında sözleşmenin ham JSON'u. Tasarım kararları ve alternatiflerin
+neden elendiği [`docs/arayuz-tasarim.md`](docs/arayuz-tasarim.md)'de.
+
+Arayüz tarayıcıda karar verdiği için `route()`'un **ikinci bir uygulaması** vardır.
+Kural tablosu kopyalanmaz — `data/rules.json` tek kaynaktan (`src/knowledge.py`)
+üretilir — ama karar *mantığı* kopyalanır. Bu kopyanın sessizce kayması, ödevin
+bütün ölçüm iddiasını geçersiz kılardı. O yüzden parite iddia değil, ölçüm:
+
+| Katman | Ne yapar |
+|---|---|
+| `tools/export_golden_expected.py` | Altın setin 37 sorusunu Python `route()`'undan geçirir, **fiilen dönen** değerleri `data/golden_expected.json`'a yazar |
+| Sayfadaki "Parite testini koş" | 37 soruyu JS yönlendiriciden geçirir, 4 alanı fixture ile karşılaştırır, sonucu ekranda gösterir |
+| `node tools/parity_check.js` | Aynı karşılaştırmayı terminalde koşar; çıkış kodu 0/1 |
+| `tests/test_parity_fixture.py` | Fixture'ın tazeliğini kilitler — eskimiş fixture'a karşı "yeşil" yalanı söylenemez |
+
+Ölçülen: **37/37**. Ayrıca geliştirme sırasında 439 girdilik (tüm anahtar kelimeler,
+büyük harfli Türkçe varyantları, 11 güvenlik kalıbı, boş/çok uzun/harfsiz sınır
+girdiler) bir diferansiyel karşılaştırma koşuldu; `clip_id`, `category`,
+`confidence`, `fallback` ve `reason` alanlarının tamamı iki uygulamada aynı çıktı.
+
+`latency_ms` karşılaştırmaya girmez: iki ayrı çalışma zamanının aynı süreyi
+vermesi beklenemez.
+
+---
+
 ## Bilinen sınırlar
 
 - **`boundary` tipinde %70.** Yukarıdaki üç vaka. Kabul eşikleri yine tutuyor;
   her biri `eval_report.md` §4'te sistemin kendi gerekçesiyle yazılı.
 - **Gecikme yerel makinede ölçüldü** ve deterministik katman ağa çıkmadığı için
   mikrosaniye düzeyinde. LLM açıldığında p95 tamamen ağ gecikmesine bağlı olur.
-- **Arayüz (`index.html`) henüz bitmedi.** Kural tablosu arayüz için
-  `data/rules.json` olarak dışa aktarıldı (`tools/export_rules.py`), ama ekran
-  katmanı bu teslimde yok. `SPEC.md` §1'in tanımladığı iki panelli arayüz
-  yazılacak iştir.
+- **Arayüz LLM katmanını göstermez.** Anahtar tarayıcıya konulmaz; sayfa
+  yalnızca deterministik katmanı çalıştırır ve bunu ekranda da yazar.
+- **Arayüz ikinci bir `route()` uygulamasıdır.** Riski ve nasıl ölçüldüğü
+  aşağıdaki "Arayüz ve parite" bölümünde.
 
 ---
 
@@ -205,8 +246,12 @@ davranışı değil. Bu yüzden bu teslimde "testler geçiyor" tek başına yete
 | `src/router.py` | Güvenlik ön-filtresi, konu tespiti, klip seçimi, JSON sözleşmesi |
 | `src/llm.py` | Opsiyonel hafif LLM katmanı; hiçbir koşulda istisna fırlatmaz |
 | `eval.py` | Altın seti koşar, ölçer ve `eval_report.md`'yi üretir |
-| `tests/` | 71 birim test — sözleşme, güvenlik, determinizm, ölçümün kendisi |
+| `tests/` | 75 birim test — sözleşme, güvenlik, determinizm, ölçümün kendisi |
 | `tests/golden_eval.json` | 37 vakalık altın set (4 tip) |
 | `data/catalog.json` | Arşivden çıkarılmış klip meta verisi (72 klip, 6 grup) |
 | `data/rules.json` | Kural tablosunun arayüz için dışa aktarılmış hâli |
-| `tools/` | `extract_catalog.py`, `export_rules.py` — üretim betikleri |
+| `index.html` | Arayüz: klip + bekleme döngüsü + eğitsel panel + ham sözleşme |
+| `src/router.js` | `router.py`'nin tarayıcı yansıması; parite ölçümle doğrulanır |
+| `data/golden_expected.json` | Python'ın altın sette fiilen döndürdüğü değerler (parite fixture'ı) |
+| `docs/arayuz-tasarim.md` | Arayüz tasarım belgesi: hedefler, karşı-hedef, elenen yaklaşımlar |
+| `tools/` | Üretim ve denetim betikleri: `extract_catalog.py`, `export_rules.py`, `export_golden_expected.py`, `parity_check.js` |
