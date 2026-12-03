@@ -17,11 +17,20 @@ garanti edilir, ve saldiri vakalari ag turu beklemeden mikrosaniyede kapanir.
 from __future__ import annotations
 
 import json
+import os
 import re
 import time
 from pathlib import Path
 
-from knowledge import BLOCKED_PATTERNS, TOPIC_INDEX, Topic, detect_topic, matched_keywords
+import llm
+from knowledge import (
+    BLOCKED_PATTERNS,
+    ROUTABLE_STANCES,
+    TOPIC_INDEX,
+    Topic,
+    detect_topic,
+    matched_keywords,
+)
 from normalize import search_key
 
 # JSON cikti sozlesmesi — `route` her kosulda tam olarak bu alanlari doner.
@@ -42,6 +51,9 @@ _FALLBACK_GROUP = "bilemedi"
 _MAX_QUERY_CHARS = 4000
 
 _HAS_LETTER_RE = re.compile(r"[0-9a-z]")
+
+# LLM katmani icin ust sinir; `.env` ile degistirilebilir.
+_DEFAULT_TIMEOUT_MS = 2000
 
 _catalog_cache: dict | None = None
 
@@ -116,7 +128,38 @@ def _fallback(reason: str, started: float, confidence: float = 1.0) -> dict:
                      True, started)
 
 
-def route(query: str) -> dict:
+def _timeout_ms() -> int:
+    try:
+        return int(os.environ.get("ROUTER_TIMEOUT_MS", _DEFAULT_TIMEOUT_MS))
+    except ValueError:
+        return _DEFAULT_TIMEOUT_MS
+
+
+def _route_via_llm(query: str, started: float) -> dict | None:
+    """Konu tespit edilemediğinde LLM katmanını dener.
+
+    `llm.classify` modul ozniteligi olarak cagrilir (`import llm`), boylece
+    testler `llm.classify`'i yamalayabilir ve bu dalin gercekten atlandigi
+    dogrulanabilir.
+    """
+    stance = llm.classify(query, list(ROUTABLE_STANCES), _timeout_ms())
+    if stance is None:
+        return None
+    clips = _clips_in_group(stance)
+    if not clips:
+        return None
+    return _response(
+        clips[0]["id"],
+        stance,
+        0.6,
+        f"Kural tablosu eslesmedi; hafif LLM katmani durusu '{stance}' olarak "
+        "siniflandirdi. Secenek listesi disinda bir cevap kabul edilmez.",
+        False,
+        started,
+    )
+
+
+def route(query: str, use_llm: bool = False) -> dict:
     """Soruyu klibe yönlendirir ve JSON sözleşmesini döndürür."""
     started = time.perf_counter()
 
@@ -142,6 +185,12 @@ def route(query: str) -> dict:
     # 3. Ders kural tablosundan konu tespiti.
     topic, confidence = detect_topic(raw)
     if topic is None:
+        # 4. Opsiyonel LLM katmani — YALNIZCA burada, yani kural tablosu
+        # eslesmediginde. Guvenlik filtresi ve konu tespiti zaten gecildi.
+        if use_llm:
+            via_llm = _route_via_llm(raw, started)
+            if via_llm is not None:
+                return via_llm
         return _fallback(
             "Soru ders kural tablosundaki hicbir konuya eslesmedi; kapsam disi "
             "kabul edilip guvenli fallback oynatildi.",
