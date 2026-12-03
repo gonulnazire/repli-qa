@@ -1,0 +1,670 @@
+{
+  "source": "examples/akademi-lab/index.html",
+  "wait_clip": {
+    "id": "soru-bekleme-dongusu",
+    "title": "Soru bekleme döngüsü · Tam tur",
+    "group": "loop",
+    "duration": 77.26,
+    "video": "../../examples/akademi-lab/klipler/loop/soru-bekleme-dongusu.mp4",
+    "poster": "../../examples/akademi-lab/assets/kareler/soru-bekleme-dongusu.jpg",
+    "transcript": "Hadi oğlum!\nSen beni neden bekletiyorsun lan?\nBeni neden bekletiyorsun?\nHızlı davran!\nAtik ol! Çevik ol!\n\nHadi oğlum!\nKıvırma, aklına ilk geleni yaz.\n\nHadi oğlum!\nSıkıldım!"
+  },
+  "routable_groups": [
+    "evet",
+    "hayir",
+    "cekince",
+    "bilemedi",
+    "acik-uclu",
+    "tesvik"
+  ],
+  "clips": [
+    {
+      "id": "BB01",
+      "title": "Ben bile bilemem",
+      "group": "bilemedi",
+      "duration": 4.74,
+      "video": "../../examples/akademi-lab/klipler/bilemedi/BB01.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/BB01.jpg",
+      "transcript": "Bu senin sorduğun soruyu kimse bilemez.\nBen bile bilemem yani."
+    },
+    {
+      "id": "BB02",
+      "title": "Karışık bir soru sordun",
+      "group": "bilemedi",
+      "duration": 5.8,
+      "video": "../../examples/akademi-lab/klipler/bilemedi/BB02.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/BB02.jpg",
+      "transcript": "Çok böyle karışık bir soru sordun yani.\n[Benim aklım sinir vermedi], anlamadım yani.\n\n[Köşeli parantezdeki bölümün sözcükleri belirsiz.]"
+    },
+    {
+      "id": "BB03",
+      "title": "Dimağım kilitlendi",
+      "group": "bilemedi",
+      "duration": 5.2,
+      "video": "../../examples/akademi-lab/klipler/bilemedi/BB03.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/BB03.jpg",
+      "transcript": "Yani Dimağım kitlendi kaldı bu soru karşısında. Ne diyeceğimi bilemedim."
+    },
+    {
+      "id": "BB04",
+      "title": "Ne diyeyim?",
+      "group": "bilemedi",
+      "duration": 9.33,
+      "video": "../../examples/akademi-lab/klipler/bilemedi/BB04.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/BB04.jpg",
+      "transcript": "Ne diyeyim?\nOlur mu diyeyim, olmaz mı diyeyim?\nGelir mi diyeyim, gelmez mi diyeyim?\nNe diyeyim?\nBilemedim."
+    },
+    {
+      "id": "BB05",
+      "title": "Einstein bile bilemez",
+      "group": "bilemedi",
+      "duration": 5.41,
+      "video": "../../examples/akademi-lab/klipler/bilemedi/BB05.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/BB05.jpg",
+      "transcript": "Yok, bunun cevabını Einstein bile bilemez."
+    },
+    {
+      "id": "BB06",
+      "title": "Başka kapıya",
+      "group": "bilemedi",
+      "duration": 5.44,
+      "video": "../../examples/akademi-lab/klipler/bilemedi/BB06.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/BB06.jpg",
+      "transcript": "Benim çözeceğim bir konu değil arkadaşım, lütfen başka kapıya."
+    },
+    {
+      "id": "BB07",
+      "title": "Gel rolleri değişelim",
+      "group": "bilemedi",
+      "duration": 7.45,
+      "video": "../../examples/akademi-lab/klipler/bilemedi/BB07.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/BB07.jpg",
+      "transcript": "Aynı soruyu ben sana sorsem sen ne derdin?\nGel rolleri değişelim."
+    },
+    {
+      "id": "BB08",
+      "title": "Hep aynı sorular",
+      "group": "bilemedi",
+      "duration": 22.89,
+      "video": "../../examples/akademi-lab/klipler/bilemedi/BB08.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/BB08.jpg",
+      "transcript": "Ya arkadaşım niye bana aynı soruları sorup duruyorsunuz ya?\nÜçünüze beşinize verdim cevabını gidin birbirinizi dışarıda sorun.\nRecep abiye sorduk ne dedi?\nSen de bunu dedi.\nAynı şeyi üşenmediniz gelip yaza yaza ya.\nKaç kere söyleyeceğiz?\nBen de insanım.\nİnternette diye sor babam sor.\nYok ya."
+    },
+    {
+      "id": "BB09",
+      "title": "Uzak olduğum bir konu",
+      "group": "bilemedi",
+      "duration": 7.69,
+      "video": "../../examples/akademi-lab/klipler/bilemedi/BB09.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/BB09.jpg",
+      "transcript": "bunu bilemem, bunu bilemem yani bu konuda sana hiç bir şey söyleyemem çünkü benim uzak olduğum bir konu"
+    },
+    {
+      "id": "BB10",
+      "title": "Operatörler yoğun",
+      "group": "bilemedi",
+      "duration": 11.75,
+      "video": "../../examples/akademi-lab/klipler/bilemedi/BB10.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/BB10.jpg",
+      "transcript": "Şu anda operatörler yoğun olduğundan sana net bir cevap veremem yani benim kafadaki operatörler.\nO yüzden sen yarın sabah tekrar gider salim kafayla gündüz gündüz ben bir cevaplayayım."
+    },
+    {
+      "id": "BB11",
+      "title": "Haklısın ama cevabı bilmiyorum",
+      "group": "bilemedi",
+      "duration": 10.56,
+      "video": "../../examples/akademi-lab/klipler/bilemedi/BB11.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/BB11.jpg",
+      "transcript": "Haklısın.\nÇok haklısın.\nSen yerden göğe kadar haklısın da ben bunun cevabını bilmiyorum."
+    },
+    {
+      "id": "BB12",
+      "title": "Sıra bana mı geldi?",
+      "group": "bilemedi",
+      "duration": 14.7,
+      "video": "../../examples/akademi-lab/klipler/bilemedi/BB12.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/BB12.jpg",
+      "transcript": "Şimdi sen hayatta her şeyin cevabını buldun da sıra bana mı geldi arkadaşım?\nHe?\nÇözemediğimiz o kadar soru var ki hayatta ya.\nŞu evrenin karanlığı, şu kainatın düzeni filan.\nBana mı geldi şimdi ya?"
+    },
+    {
+      "id": "KE02",
+      "title": "Fırsatlar kolay ele geçmez",
+      "group": "evet",
+      "duration": 4.5,
+      "video": "../../examples/akademi-lab/klipler/evet/KE02.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/KE02.jpg",
+      "transcript": "Şimdi bak, bu tür fırsatlar çok kolay ele geçmez, akıllı davran."
+    },
+    {
+      "id": "KE03",
+      "title": "Tereddüt etme",
+      "group": "evet",
+      "duration": 4.57,
+      "video": "../../examples/akademi-lab/klipler/evet/KE03.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/KE03.jpg",
+      "transcript": "Bence hiç tereddüt etme."
+    },
+    {
+      "id": "KE04",
+      "title": "Sonuna kadar devam et",
+      "group": "evet",
+      "duration": 7.22,
+      "video": "../../examples/akademi-lab/klipler/evet/KE04.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/KE04.jpg",
+      "transcript": "Bak bence bu iyi bir fırsat yani bunu yakaladıysan sonuna kadar devam edeceksin ipin ucunu bırakmayacaksın"
+    },
+    {
+      "id": "KE05",
+      "title": "Hemen harekete geç",
+      "group": "evet",
+      "duration": 7.32,
+      "video": "../../examples/akademi-lab/klipler/evet/KE05.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/KE05.jpg",
+      "transcript": "Hemen harekete geç.\nHemen koş harekete geç.\nNiye bekliyorsun hala klaviyenin önünde?\nKoş harekete geç.\nYürü git."
+    },
+    {
+      "id": "KE06",
+      "title": "Bu iş oldu bil",
+      "group": "evet",
+      "duration": 9.61,
+      "video": "../../examples/akademi-lab/klipler/evet/KE06.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/KE06.jpg",
+      "transcript": "Bu iş oldu bil\nBak buraya yazıyorum\nBu iş oldu bil\nKesinlikle oldu bu iş\nKafana takma yürü git devam et"
+    },
+    {
+      "id": "KE07",
+      "title": "Sonunda mutlu olacaksın",
+      "group": "evet",
+      "duration": 11.89,
+      "video": "../../examples/akademi-lab/klipler/evet/KE07.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/KE07.jpg",
+      "transcript": "Biraz böyle alengir, cihangir biraz böyle sıkıntı oluyor ama sonunda çok mutlu olacaksın.\nBen sana bunu diyeyim.\nYani böyle olacak mı olmayacak mı sıkıntısı olacak.\nÇok mutlu olacaksın."
+    },
+    {
+      "id": "KE08",
+      "title": "İşin doğrusunu yap",
+      "group": "evet",
+      "duration": 16.69,
+      "video": "../../examples/akademi-lab/klipler/evet/KE08.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/KE08.jpg",
+      "transcript": "Şimdi güzel arkadaşım bak ya bir işin doğrusunu yap ya da yapma onu mu edeyim bunu mu edeyim öyle mi davranalım kesin ol ya net ol davranabiliyorsan net davran neyi sorguluyorsun daha ya"
+    },
+    {
+      "id": "KE09",
+      "title": "Acele etmeden ilerle",
+      "group": "evet",
+      "duration": 15.37,
+      "video": "../../examples/akademi-lab/klipler/evet/KE09.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/KE09.jpg",
+      "transcript": "Bazen insanların çok üzerine gitmemek lazım anladın mı yani acele etmeden böyle ığıl ığıl kıvıl kıvıl ilerlemek lazım çaktırmadan dipten dipten saman altından su yürüt yan cebime koy mantı anladın mı"
+    },
+    {
+      "id": "KE10",
+      "title": "Hızlı ve çevik ol",
+      "group": "evet",
+      "duration": 7.92,
+      "video": "../../examples/akademi-lab/klipler/evet/KE10.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/KE10.jpg",
+      "transcript": "Bence hemen harekete geç.\nHiçbir şekilde bekleme.\nHızlı ol, atık ol, çevik ol."
+    },
+    {
+      "id": "KE12",
+      "title": "İhtimal hesabı",
+      "group": "evet",
+      "duration": 22.16,
+      "video": "../../examples/akademi-lab/klipler/evet/KE12.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/KE12.jpg",
+      "transcript": "Şimdi bu işin olma olasılığı yani yüzde on sekizini alsak oradan onun iki çıkarsak oradan elli beş artısına çıksak doksana etmiş yetmişle onu böysek\nonun kare kokunun yedi katına alsak binle çarpsak binle onu çarptıktan sonra orada tabi farklı yapılanmalar olacak ama ondan sonra yani yüzde elli bir tahribi bu iş olacak."
+    },
+    {
+      "id": "KE13",
+      "title": "Ben hissederim",
+      "group": "evet",
+      "duration": 10.96,
+      "video": "../../examples/akademi-lab/klipler/evet/KE13.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/KE13.jpg",
+      "transcript": "Ben hissederim arkadaş, temiz kalpli insanım, sen de benim gibi temiz kalplisin, klavye dokunuşundan belli, o yüzden bu iş olacak, bu iş olacak."
+    },
+    {
+      "id": "KE14",
+      "title": "Net, açık, kesin evet",
+      "group": "evet",
+      "duration": 15.14,
+      "video": "../../examples/akademi-lab/klipler/evet/KE14.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/KE14.jpg",
+      "transcript": "Evet Evet Takma Kafana Cevabım Evet Net Açık Kesin Evet Ben Anlarım Yürü Hadi Koçum Aslansın Kaplansın Koç Bakayım Kim Tutar Seni"
+    },
+    {
+      "id": "KE15",
+      "title": "Cevabım evet",
+      "group": "evet",
+      "duration": 11.01,
+      "video": "../../examples/akademi-lab/klipler/evet/KE15.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/KE15.jpg",
+      "transcript": "Evet, kesinlikle açık ve net cevabım evet.\nNeden?\nÇünkü sen aslansın, kaplansın, koparılırsın adamdan."
+    },
+    {
+      "id": "KE16",
+      "title": "Arkana yaslan",
+      "group": "evet",
+      "duration": 28.37,
+      "video": "../../examples/akademi-lab/klipler/evet/KE16.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/KE16.jpg",
+      "transcript": "Şimdi sen oturduğun yerde bir arkana yaslan bakalım, yaslan yaslan.\nŞimdi ben bilgisayar programım diye, görmüyor diye yaslanmıyorsun sen.\nYaslan şimdi arkana tekrar, yaslan arkana!\nBir şey diyorsak yapın be!\nAllah Allah! Derin nefes al, al.\nÇek içine, bırak.\nÇek içine, bırak.\nŞimdi harekete geçebilirsin artık.\nHarekete geçebilirsin.\nYani hiç düşünme, yürü koçum devam, yürü devam!"
+    },
+    {
+      "id": "KE17",
+      "title": "Müjdemi isterim",
+      "group": "evet",
+      "duration": 16.09,
+      "video": "../../examples/akademi-lab/klipler/evet/KE17.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/KE17.jpg",
+      "transcript": "Müjdemi isterim. Müjdemi isterim koçum. Bu işin olacak.\nBak. Aha buraya yazıyorum bak. Olmazsa gel ben oldurtacağım.\nArkanda koskoca Recep İvedik var. Takılma. Devam."
+    },
+    {
+      "id": "KE18",
+      "title": "Sevinen taraf sen olacaksın",
+      "group": "evet",
+      "duration": 17.62,
+      "video": "../../examples/akademi-lab/klipler/evet/KE18.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/KE18.jpg",
+      "transcript": "Bak, şimdi bu işte sevinen taraf sen olacaksın.\nTamam mı?\nSevinen taraf sen olacağına göre, diğer taraf ne olacak?\nÜzülen taraf.\nÇok ağlayacak.\nAma boş ver.\nSen kendi dalgına bak.\nSen sevincini yaşa."
+    },
+    {
+      "id": "EG01",
+      "title": "Pahalıya patlayabilir",
+      "group": "tesvik",
+      "duration": 17.21,
+      "video": "../../examples/akademi-lab/klipler/tesvik/EG01.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/EG01.jpg",
+      "transcript": "Bak yabancıdan duymuş olma ama bu sana pahalıya patlayacak gibi gözüküyor yani.\nDikkat et de kötü patlamasın.\nYani çünkü iki çeşit patlama var.\nBir harici patlamalar bir de insanın içinde patlarsa o çok kötü oluyor.\nBenim çok konu içimde patladı yani dikkat et."
+    },
+    {
+      "id": "EG02",
+      "title": "Kaplan gibi cesur ol",
+      "group": "tesvik",
+      "duration": 12.86,
+      "video": "../../examples/akademi-lab/klipler/tesvik/EG02.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/EG02.jpg",
+      "transcript": "Cesur davran, kaplan gibi böyle, avına atlayan kaplan gibi böyle, kaplan nasıl görür oradan bufaloyu, koşar koşar, tırnağa geçirir, ısırır, indirir. Kaplan gibi ol, atik ol."
+    },
+    {
+      "id": "EG03",
+      "title": "İstediğinin peşinden koş",
+      "group": "tesvik",
+      "duration": 20.69,
+      "video": "../../examples/akademi-lab/klipler/tesvik/EG03.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/EG03.jpg",
+      "transcript": "Şşşş! Bak hele buraya.\nOğlum cesur davran!\nCesur davran!\nÖyle kenara köşeye çekilmiş sincap gibi duracaksın ya, cesur davran!\nİstediğinin peşinden koş ya!\nAlırsın!\nÇıta gibi ol, kaplan gibi ol!\nNasıl bufaloyu dişliyor, tırnaklıyor?\nÖyle dişle, tırnakla konuları!"
+    },
+    {
+      "id": "EG04",
+      "title": "Aşırıya kaçma",
+      "group": "tesvik",
+      "duration": 14.33,
+      "video": "../../examples/akademi-lab/klipler/tesvik/EG04.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/EG04.jpg",
+      "transcript": "Aşırıya kaçma.\nTamam mı?\nAşırıya kaçma.\nYani onu özendim, bunu özendim.\nEfendim orama piercing taktırdım.\nBurama efendim tatu yaptırdım.\nBuradan sırttan ismi yazdım.\nBunlara kaçma.\nAşırıya kaçma."
+    },
+    {
+      "id": "EG05",
+      "title": "Şansını dene",
+      "group": "tesvik",
+      "duration": 17.76,
+      "video": "../../examples/akademi-lab/klipler/tesvik/EG05.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/EG05.jpg",
+      "transcript": "Vallahi bak, şansını dene, tutar tutmaz, orası ayrı ama sen şansını dene, içinde kalacağına, değil mi? En iyisi bu, bazen oturursun dersin ki ulan, ulan keşke yapsaydım be, ulan keşke bunu yapsaydım be, bunlara mahal vermeyin."
+    },
+    {
+      "id": "EG06",
+      "title": "Sabırlı ol",
+      "group": "tesvik",
+      "duration": 23.36,
+      "video": "../../examples/akademi-lab/klipler/tesvik/EG06.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/EG06.jpg",
+      "transcript": "Sabırlı ol arkadaşım sabırlı ol\nBak sana birkaç tane atasüzü söyleyeyim\nSabırla ilgili\nAyağını yılganına geri uzat\nÜzün üzüme baka baka karar er\nTenceren dibin kara seninki benden kara\nBak hepsinin ortak noktası sabır\nBiraz sabırlı olun ya\nBiraz sabırlı olun"
+    },
+    {
+      "id": "EG07",
+      "title": "Keyfini çıkar",
+      "group": "tesvik",
+      "duration": 13.21,
+      "video": "../../examples/akademi-lab/klipler/tesvik/EG07.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/EG07.jpg",
+      "transcript": "E ne güzel ya bunun keyfini çıkarsana arkadaşım, bunun keyfini çıkarsana, bunun sefasını sürsene, elense yapsana, senin derdin ne, hala bir araçtasın, bırak ya keyfini sür."
+    },
+    {
+      "id": "EG08",
+      "title": "Su yolunu bulur",
+      "group": "tesvik",
+      "duration": 13.86,
+      "video": "../../examples/akademi-lab/klipler/tesvik/EG08.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/EG08.jpg",
+      "transcript": "Sen kendini ferah tut, su yolunu bulur, her şey rayına girer. Ben hep hayatta öyle yaptım bak, bu zamana kadar yaşadıysam hep kendimi ferah tuttum, vantilatörümü eksik etmem."
+    },
+    {
+      "id": "EG09",
+      "title": "Bence olur",
+      "group": "tesvik",
+      "duration": 13.05,
+      "video": "../../examples/akademi-lab/klipler/tesvik/EG09.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/EG09.jpg",
+      "transcript": "Vallahi bence olur, başkası ne der bilmem ama bence olur, gerçi başkalarını da kaale almayacaksın ya, milletin ağzı torba değil ki büzesin, herkes konuşup duruyor, [belirsiz] kafana göre takıl, kesin olacak, olur olur, bence olur.\n\n[Köşeli parantezdeki bölümün sözcükleri belirsiz.]"
+    },
+    {
+      "id": "EG10",
+      "title": "Umudunu kaybetme",
+      "group": "tesvik",
+      "duration": 16.02,
+      "video": "../../examples/akademi-lab/klipler/tesvik/EG10.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/EG10.jpg",
+      "transcript": "Ya umudunu kaybetme!\nKaransarlığa kapılma!\nNiye karansarlığa kapılıyorsun ya?\nNiye karansarlığa kapılıyorsun?\nDevam et!\nUmudunu kaybetme!\nSonunda istediğini alacaksın arkadaş!"
+    },
+    {
+      "id": "EG11",
+      "title": "Gözündeki azim",
+      "group": "tesvik",
+      "duration": 10.8,
+      "video": "../../examples/akademi-lab/klipler/tesvik/EG11.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/EG11.jpg",
+      "transcript": "Senin gözündeki şeyi sevdim delikanlı.\nBak çalışkan birine benziyorsun, azimlisin, peksin, çeviksin.\nSenin işin üstesinden gelirsin, hiç kafana takma."
+    },
+    {
+      "id": "HG01",
+      "title": "Çok emin olma",
+      "group": "cekince",
+      "duration": 8.94,
+      "video": "../../examples/akademi-lab/klipler/cekince/HG01.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/HG01.jpg",
+      "transcript": "Ben de sana bir tavsiyesi bu tip konularda çok emin olma.\nÖyle hemen emin olma.\nBir araştır irdele."
+    },
+    {
+      "id": "HG02",
+      "title": "Daha sonra bir daha ele al",
+      "group": "cekince",
+      "duration": 13.96,
+      "video": "../../examples/akademi-lab/klipler/cekince/HG02.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/HG02.jpg",
+      "transcript": "Bence bu işi daha sonra bir daha ele al yani bunu hemen böyle aceleye punduna getirme daha sonra bir daha bir ele al bir düşün bir kenara bırak koy cebe daha sonra değerlendir"
+    },
+    {
+      "id": "HG03",
+      "title": "Boş yere para harcama",
+      "group": "cekince",
+      "duration": 12.08,
+      "video": "../../examples/akademi-lab/klipler/cekince/HG03.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/HG03.jpg",
+      "transcript": "Bence bu sorunun yaneti boş yere para harcamak olur.\nNe diye sokağa para atasın ya?\nNe diye para harcasın?\nVakit nakittir.\nAyağını yorganına göre uzat."
+    },
+    {
+      "id": "HG04",
+      "title": "Zaman her şeyin ilacı",
+      "group": "cekince",
+      "duration": 11.28,
+      "video": "../../examples/akademi-lab/klipler/cekince/HG04.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/HG04.jpg",
+      "transcript": "Zaman her şeyin ilacı arkadaş. Bir yıl geçer, iki yıl geçer, bu konunun hiç önemi kalmaz. Ben sana diyeyim. O yüzden pek takılma."
+    },
+    {
+      "id": "HG05",
+      "title": "Yeni fırsatı yakalarsın",
+      "group": "cekince",
+      "duration": 9.03,
+      "video": "../../examples/akademi-lab/klipler/cekince/HG05.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/HG05.jpg",
+      "transcript": "Bırak bunları geç, bırak.\nGeçsin bu gitsin, bu fırsat geçsin gitsin.\nOportünist ol, yeni fırsatı yakalarsın ya.\nBırak geçsin gitsin."
+    },
+    {
+      "id": "HG06",
+      "title": "Takıntıya dönüştürme",
+      "group": "cekince",
+      "duration": 15.51,
+      "video": "../../examples/akademi-lab/klipler/cekince/HG06.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/HG06.jpg",
+      "transcript": "Ya evladım sen ne ruh hastası bir insansın ne patetiksin ne obsesif şizofrenik kompalsif masif ataksın ya sen ne biçim bir insansın böyle soruma olur ya biraz kultur bu depresyonik hayattan çık"
+    },
+    {
+      "id": "HG07",
+      "title": "Önerilere açık ol",
+      "group": "cekince",
+      "duration": 19.09,
+      "video": "../../examples/akademi-lab/klipler/cekince/HG07.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/HG07.jpg",
+      "transcript": "Yok öyle kafana göre iş yapma, bir kere önerileri açık ol ya, insanlardan bir feedback al, insanlardan bir backup al, efendim know-how'lara açık ol, bir işin know-how'ını kaç kişi biliyor ya, know-how dediğin öyle how-how değil, know-how ya."
+    },
+    {
+      "id": "KH01",
+      "title": "Bu kesinlikle olmaz",
+      "group": "hayir",
+      "duration": 8.52,
+      "video": "../../examples/akademi-lab/klipler/hayir/KH01.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/KH01.jpg",
+      "transcript": "Olmaz. Bu kesinlikle olmaz. Kesinlikle bu dediğin kabul olmaz. Asla kabul edemem. Olmaz."
+    },
+    {
+      "id": "KH02",
+      "title": "Aramızda kalsın",
+      "group": "hayir",
+      "duration": 14.98,
+      "video": "../../examples/akademi-lab/klipler/hayir/KH02.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/KH02.jpg",
+      "transcript": "Bak bu konuyu kimseye açma olur mu?\nBiz seninle arkadaşız diye söylüyorum bak aramızda kalsın bu konuyu sakın kimseye açma\nSeninle dalga geçerler, salak derler, gerzek derler bu çocuğa\nSakın bunu kendi içine sakla, kimseyle paylaşma"
+    },
+    {
+      "id": "KH03",
+      "title": "İnadı bırak",
+      "group": "hayir",
+      "duration": 11.33,
+      "video": "../../examples/akademi-lab/klipler/hayir/KH03.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/KH03.jpg",
+      "transcript": "Şimdi bak bu konuda inadı bırak arkadaşım. Bırak inadı.\nNe diye inat yapacaksın ya?\nBırak herkes yoluna gitsin. Bırak inadı."
+    },
+    {
+      "id": "KH04",
+      "title": "Şükretmesini bil",
+      "group": "hayir",
+      "duration": 8.88,
+      "video": "../../examples/akademi-lab/klipler/hayir/KH04.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/KH04.jpg",
+      "transcript": "Şükür etmesini bil, her şeyin başı şükür etmesini bil."
+    },
+    {
+      "id": "KH05",
+      "title": "Başka konulara odaklan",
+      "group": "hayir",
+      "duration": 14.3,
+      "video": "../../examples/akademi-lab/klipler/hayir/KH05.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/KH05.jpg",
+      "transcript": "Başka konulara odaklan ya. Başka konulara odaklan. Bir bu konu mu kaldı? Başka konulara bak. Başka problem bol. Dön. Başka nerede problem var? Ara. Başka bir şeye odaklan ya."
+    },
+    {
+      "id": "KH06",
+      "title": "Pişman olabilirsin",
+      "group": "hayir",
+      "duration": 13.26,
+      "video": "../../examples/akademi-lab/klipler/hayir/KH06.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/KH06.jpg",
+      "transcript": "Bak ben sadim pişman olacak gibi duruyorsun ama tam da bilemiyorum ama pişman olacak gibi duruyorsun kesin pişman olacaksın öyle bile durmuyorsun kesin pişman olacaksın"
+    },
+    {
+      "id": "KH07",
+      "title": "Boşuna çaba sarf etme",
+      "group": "hayir",
+      "duration": 11.15,
+      "video": "../../examples/akademi-lab/klipler/hayir/KH07.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/KH07.jpg",
+      "transcript": "Bırak!\nBoşuna çaba sarf etme!\nEheeey!\nBak beni bağırttırıyorsun gördün mü internet ortamında?\nBoşuna çaba sarf etme!"
+    },
+    {
+      "id": "KH08",
+      "title": "Beni güldürdün",
+      "group": "hayir",
+      "duration": 10.4,
+      "video": "../../examples/akademi-lab/klipler/hayir/KH08.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/KH08.jpg",
+      "transcript": "Bıhı, bıhı, gülünç olma ya, gülünç olma ya, beni güldürdün Allah da seni güldürsün, bıhı,"
+    },
+    {
+      "id": "KH09",
+      "title": "Salih abiye danışalım",
+      "group": "hayir",
+      "duration": 16.69,
+      "video": "../../examples/akademi-lab/klipler/hayir/KH09.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/KH09.jpg",
+      "transcript": "Hee bak şimdi bunu ben de bilemedim ya\nBir saniye bekler misin canım\nSalih abi\nSalih abi\nArkadaşın sorusunun cevabı ne o\nNe olacak\nYok mu\nOlmuyor mu\nHe olmuyormuş"
+    },
+    {
+      "id": "KH10",
+      "title": "Sence olur mu?",
+      "group": "hayir",
+      "duration": 19.85,
+      "video": "../../examples/akademi-lab/klipler/hayir/KH10.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/KH10.jpg",
+      "transcript": "Sence? Sence olur mu? Bana yazması kolay bir düşün bakalım yazarken bir düşün. Sence olur mu? Olur mu ya böyle bir şey? Mantık çeçevesinde mi?\nBiraz yani böyle soruları yazarken parmağınızın ucuna geldiğinde bir efendim düşün ya parmağının ucundan çıkan şeyi bir duy be."
+    },
+    {
+      "id": "KH12",
+      "title": "Cevabı hayır",
+      "group": "hayir",
+      "duration": 19.2,
+      "video": "../../examples/akademi-lab/klipler/hayir/KH12.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/KH12.jpg",
+      "transcript": "Öncelikle böyle bir soru sorduğun için seni çok tebrik ederim\ndeğerli kardeşim. Son derece dingil bir soru sordun. Yani\nböyle bir soru sorulur mu ya? Cevabı hayır. Çekil git\nbilgisayarın önünden. Çekil git bilgisayarın önünden. Bırak\nklavyeyi, [belirsiz], mouse'u bile bırak.\n\n[Köşeli parantezdeki bölümün sözcükleri belirsiz.]"
+    },
+    {
+      "id": "KH13",
+      "title": "Avucunu yalarsın",
+      "group": "hayir",
+      "duration": 14.09,
+      "video": "../../examples/akademi-lab/klipler/hayir/KH13.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/KH13.jpg",
+      "transcript": "Üff!\nBunu hiç söylemek istemezdim ama...\n...kusura bakma da...\n...şu avucun var ya...\n...bir güzel yalayacaksın manda dili gibi böyle yalayacaksın avucun...\n...kusura bakma yapacak hiçbir şey yok..."
+    },
+    {
+      "id": "KH14",
+      "title": "Bu dosyayı hemen kapat",
+      "group": "hayir",
+      "duration": 14.56,
+      "video": "../../examples/akademi-lab/klipler/hayir/KH14.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/KH14.jpg",
+      "transcript": "Bu dosyayı hemen kapat, hemen bu dosyayı kapat, kapattığın gibi uzaklaş, bir daha da yüzüne bakma.\nUnut bunu, bunu sorma bile, unut.\nBitti gitti, hadi."
+    },
+    {
+      "id": "KH15",
+      "title": "Gözünü kapat ve hayal et",
+      "group": "hayir",
+      "duration": 17.62,
+      "video": "../../examples/akademi-lab/klipler/hayir/KH15.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/KH15.jpg",
+      "transcript": "Şimdi kapat gözünü, kapat gözünü, kapat oğlum, kapat, görüyoruz buradan, kapat gözünü, ha, hayal et şimdi, istediğin, ulaşmak istediğin şeye, hayal et, aç şimdi, ulaştın mı, ulaşamadın, demek ki olmayacak, bu kadar basit."
+    },
+    {
+      "id": "KH16",
+      "title": "Bak, ben buna gülerim",
+      "group": "hayir",
+      "duration": 13.54,
+      "video": "../../examples/akademi-lab/klipler/hayir/KH16.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/KH16.jpg",
+      "transcript": "Bak ben buna gülerim.\nBen buna aynen bak şöyle gülerim.\nBunu yapma.\nVallahi el alem sana güler.\nKendin insanları güldürtme.\nYapma bunu. Bırak."
+    },
+    {
+      "id": "KH17",
+      "title": "Ctrl+Alt+Delete",
+      "group": "hayir",
+      "duration": 10.38,
+      "video": "../../examples/akademi-lab/klipler/hayir/KH17.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/KH17.jpg",
+      "transcript": "Aklından bile geçireyim deme. Sil bu formatı, sil, unut. Ctrl+Alt+Delete. [Belirsiz] Tamam mı?\n\n[Köşeli parantezdeki bölümün sözcükleri belirsiz.]"
+    },
+    {
+      "id": "OC01",
+      "title": "Sürprizlere hazırlıklı ol",
+      "group": "acik-uclu",
+      "duration": 16.97,
+      "video": "../../examples/akademi-lab/klipler/acik-uclu/OC01.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/OC01.jpg",
+      "transcript": "He bu konuda sürprizlere hazırlıklı olur.\nErkek adam dediğin bütün sürprizlere hazırlıklı olur.\nYiğit gibi cengâver gibi dikilir.\n[Sürprizle ilgili ifade belirsiz.]\nAma kadınsan muhakkak böyle bir “Ay, onu mu ettin, bunu mu ettin?” diye bir şaşıracaksın.\n\n[Köşeli parantezdeki bölümün sözcükleri belirsiz.]"
+    },
+    {
+      "id": "OC02",
+      "title": "Her şey senin elinde",
+      "group": "acik-uclu",
+      "duration": 16.86,
+      "video": "../../examples/akademi-lab/klipler/acik-uclu/OC02.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/OC02.jpg",
+      "transcript": "Bak, her şey senin elinde, herkes kendi tuttuğunu koparırmış, hepinizin tuttuğu altın olsun ama valla artık ne kadar elinde bulunduracaksın ne yapacaksın orasına sen karar verir ama her şey senin elinde."
+    },
+    {
+      "id": "OC03",
+      "title": "Ya koparacaksın ya bulaştıracaksın",
+      "group": "acik-uclu",
+      "duration": 9.03,
+      "video": "../../examples/akademi-lab/klipler/acik-uclu/OC03.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/OC03.jpg",
+      "transcript": "Bu işi ya koparacaksın ya da eline yüzüne bulaştıracaksın.\nBenim buradan gördüğüm bu."
+    },
+    {
+      "id": "OC04",
+      "title": "Kalbinin sesini dinle",
+      "group": "acik-uclu",
+      "duration": 11.38,
+      "video": "../../examples/akademi-lab/klipler/acik-uclu/OC04.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/OC04.jpg",
+      "transcript": "Arkadaşım, mantığın değil, kalbinin sesini dinleyeceksin.\nBen gönül adamıyım.\nHayatta her zaman kalbimin sesini dinledim.\nO yüzden şimdi beş kuruşum yok."
+    },
+    {
+      "id": "OC05",
+      "title": "İçinden ne geçiyorsa",
+      "group": "acik-uclu",
+      "duration": 8.96,
+      "video": "../../examples/akademi-lab/klipler/acik-uclu/OC05.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/OC05.jpg",
+      "transcript": "İçinde ne geçiyorsa o.\nEğer bakarsın kafan o yana kaydı o yana git.\nBu yana kaydı o yana git."
+    },
+    {
+      "id": "OC06",
+      "title": "Tehlikeli sulardasın",
+      "group": "acik-uclu",
+      "duration": 14.26,
+      "video": "../../examples/akademi-lab/klipler/acik-uclu/OC06.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/OC06.jpg",
+      "transcript": "Dikkatli ol. Dikkat et. Tehlikeli sularda eziyorsun koçum. Tehlikeli sulardasın yavrum. Dikkat et. Aklını başına topla pür dikkat kesil. Tamam mı koçum?"
+    },
+    {
+      "id": "OC07",
+      "title": "Git babana sor",
+      "group": "acik-uclu",
+      "duration": 5.18,
+      "video": "../../examples/akademi-lab/klipler/acik-uclu/OC07.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/OC07.jpg",
+      "transcript": "Bu soruyu bana sorma, yürü git babana sor, yürü git babana sor."
+    },
+    {
+      "id": "OC08",
+      "title": "Git annene danış",
+      "group": "acik-uclu",
+      "duration": 13.17,
+      "video": "../../examples/akademi-lab/klipler/acik-uclu/OC08.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/OC08.jpg",
+      "transcript": "Bence git anana sor, bir yana danış, ana yüreği bu, belki doğru bir şey söyler, belki bir anda aklını da fişek yaktırır, en güzeli aileyle konuş bak bu konuları."
+    },
+    {
+      "id": "OC09",
+      "title": "Başkalarını izle",
+      "group": "acik-uclu",
+      "duration": 15.98,
+      "video": "../../examples/akademi-lab/klipler/acik-uclu/OC09.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/OC09.jpg",
+      "transcript": "Başkalarını izle bakalım onlar ne yapıyor yani onlar stratejilerini nasıl belirlemiştir diye bir izle bakalım.\nMesela düşük Recep Vedik olsa bu konuda ne yapardı de.\nBir kafanda bunu sempoze et tamam mı?\nO sempozyumun sonucunda bir şeye varırsın."
+    },
+    {
+      "id": "OC10",
+      "title": "Bu konu biraz flu",
+      "group": "acik-uclu",
+      "duration": 12.12,
+      "video": "../../examples/akademi-lab/klipler/acik-uclu/OC10.mp4",
+      "poster": "../../examples/akademi-lab/assets/kareler/OC10.jpg",
+      "transcript": "Sempozyumun sonucunda bir şeye varırsın.\nYani bu konu birazcık flu anlatabiliyor muyum?\nYani net olmayan bir konu olduğu için tam anlamıyla bir şey söylemem mümkün değil."
+    }
+  ]
+}
