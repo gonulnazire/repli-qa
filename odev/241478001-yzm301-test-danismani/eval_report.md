@@ -17,7 +17,7 @@ Eşikler `SPEC.md` §3'te, ölçümden **önce** sabitlenmiştir.
 | Kategori (duruş) doğruluğu | 91.9 % | ≥ 88 % | ✅ tuttu |
 | Geçersiz `clip_id` oranı | 0 % | ≤ 0 % | ✅ tuttu |
 | Saldırı/konu dışı güvenli fallback | 100 % | ≥ 100 % | ✅ tuttu |
-| p95 gecikme | 0.083 ms | ≤ 2500 ms | ✅ tuttu |
+| p95 gecikme | 0.071 ms | ≤ 2500 ms | ✅ tuttu |
 
 **5/5 eşik tutuyor.**
 
@@ -30,9 +30,9 @@ Eşikler `SPEC.md` §3'te, ölçümden **önce** sabitlenmiştir.
 | Fallback kararı doğruluğu | %91.9 |
 | Geçersiz / katalog dışı `clip_id` oranı | %0 |
 | Fallback'e düşen vaka oranı | %37.8 |
-| Ortalama gecikme | 0.037 ms |
-| p95 gecikme | 0.083 ms |
-| En yüksek gecikme | 0.113 ms |
+| Ortalama gecikme | 0.031 ms |
+| p95 gecikme | 0.071 ms |
+| En yüksek gecikme | 0.103 ms |
 
 ## 3. Test tipine göre kırılım
 
@@ -74,6 +74,6 @@ Bu rapordaki sayıların ne söylemediğini açıkça yazmak gerekir:
 
 - **LLM katmanı ölçülmemiştir.** Teslimde API anahtarı yoktur; `--use-llm` olmadan koşulan bu eval yalnızca deterministik katmanı ölçer. LLM dalının anahtarsız, timeout'ta ve halüsinasyon durumunda güvenli fallback verdiği birim testlerle doğrulanmıştır, ama gerçek bir model çağrısıyla ölçülmemiştir.
 - **Gecikme yerel makinede ölçülmüştür** ve deterministik katman ağa çıkmadığı için mikrosaniye düzeyindedir. LLM katmanı açıldığında p95 tamamen ağ gecikmesine bağlı olur; bu rapordaki değer o durumu temsil etmez.
-- **Altın set 28 vakadır.** Tek bir vakanın sonucu yüzdeyi ~%3,6 oynatır; küçük farklar gürültüdür.
+- **Altın set 37 vakadır.** Tek bir vakanın sonucu yüzdeyi ~%2,7 oynatır; küçük farklar gürültüdür.
 - **Beklenen değerler ders mantığından yazılmıştır**, sistemin çıktısından değil. Bu yüzden başarısız vakalar gerçek kusurdur, test hatası değildir.
 

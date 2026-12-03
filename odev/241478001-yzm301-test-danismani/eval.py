@@ -211,6 +211,12 @@ def render_report(summary: dict) -> str:
                 "",
             ]
 
+    # Tek vakanin yuzdeye etkisi: 100 / vaka sayisi. SABIT YAZILMAZ — bu satir
+    # bir zamanlar "28 vaka / ~%3,6" diye elle yazilmisti ve set 37 vaka oldugunda
+    # rapor sessizce yanlis bilgi vermeye basladi (bkz. tests/test_eval.py).
+    per_case = (100 / summary["total"]) if summary["total"] else 0.0
+    per_case_tr = f"{per_case:.1f}".replace(".", ",")
+
     lines += [
         "## 5. Ölçümün sınırları",
         "",
@@ -224,8 +230,8 @@ def render_report(summary: dict) -> str:
         "- **Gecikme yerel makinede ölçülmüştür** ve deterministik katman ağa "
         "çıkmadığı için mikrosaniye düzeyindedir. LLM katmanı açıldığında p95 "
         "tamamen ağ gecikmesine bağlı olur; bu rapordaki değer o durumu temsil etmez.",
-        "- **Altın set 28 vakadır.** Tek bir vakanın sonucu yüzdeyi ~%3,6 oynatır; "
-        "küçük farklar gürültüdür.",
+        f"- **Altın set {summary['total']} vakadır.** Tek bir vakanın sonucu "
+        f"yüzdeyi ~%{per_case_tr} oynatır; küçük farklar gürültüdür.",
         "- **Beklenen değerler ders mantığından yazılmıştır**, sistemin çıktısından "
         "değil. Bu yüzden başarısız vakalar gerçek kusurdur, test hatası değildir.",
         "",

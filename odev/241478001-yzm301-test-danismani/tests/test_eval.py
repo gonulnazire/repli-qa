@@ -9,7 +9,7 @@ SUBMISSION = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(SUBMISSION))
 sys.path.insert(0, str(SUBMISSION / "src"))
 
-from eval import percentile, run_eval  # noqa: E402
+from eval import percentile, render_report, run_eval  # noqa: E402
 
 
 def _case(**over) -> dict:
@@ -72,6 +72,29 @@ class TestRunEval(unittest.TestCase):
         summary = run_eval([_case()], use_llm=False)
         self.assertGreaterEqual(summary["mean_latency_ms"], 0.0)
         self.assertGreaterEqual(summary["p95_latency_ms"], 0.0)
+
+
+class TestRenderReportLimits(unittest.TestCase):
+    """§5 "Ölçümün sınırları" bölümü ölçümden türemeli, elle yazılmamalı.
+
+    Bu test bir ajan hatasını kilitler: bölüm "Altın set 28 vakadır" diye
+    SABIT yazılmıştı, set ise 37 vakaydı. Rapor, kendi başlığında "elle
+    yazılmaz" diye övünürken içinde elle yazılmış yanlış bir sayı taşıyordu.
+    """
+
+    def test_case_count_comes_from_the_summary(self):
+        summary = run_eval([_case(id="T1"), _case(id="T2"), _case(id="T3")],
+                           use_llm=False)
+        self.assertIn(f"**Altın set {summary['total']} vakadır.**",
+                      render_report(summary))
+
+    def test_per_case_sensitivity_is_derived_not_fixed(self):
+        # 3 vakada tek vaka yuzdeyi 33,3 puan oynatir; 37 vakada 2,7.
+        summary = run_eval([_case(id="T1"), _case(id="T2"), _case(id="T3")],
+                           use_llm=False)
+        report = render_report(summary)
+        self.assertIn("~%33,3", report)
+        self.assertNotIn("~%3,6", report)
 
 
 if __name__ == "__main__":
