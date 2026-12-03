@@ -1,6 +1,7 @@
 # Arayüz Tasarımı — `index.html`
 
-> Tarih: 2026-12-03 · Durum: onaylandı (Yaklaşım A), inşa ediliyor
+> Tarih: 2026-12-03 · Durum: tamamlandı (Yaklaşım A) — `index.html` + `src/router.js`
+> teslimde, parite 37/37, demo videosu README'de.
 > İlgili: [`SPEC.md`](../SPEC.md) §1 ve §4
 
 ## Niyet

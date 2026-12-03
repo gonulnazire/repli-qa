@@ -182,9 +182,11 @@ vermesi beklenemez.
 
 ## Demo video
 
-> ⏳ **Kayıt bekleniyor.** 60–90 sn: bir normal soru, bir prompt-injection denemesi
-> (güvenli fallback'in çalıştığını göstermek için) ve bir konu dışı soru. Arayüz
-> katmanı bitince çekilip linki buraya eklenecek.
+**▶ [Demo videosu (YouTube)](https://youtu.be/-DSJQdZjyhY)**
+
+Arayüzün çalışır hâli: soru → bekleme döngüsü → seçilen klip, duruş rozeti ve
+kararın gerekçesi. Kayıtta kullanılan arayüz bu klasördeki `index.html`'dir;
+repo kökünden `python3 -m http.server 8000` ile aynısı yerelde açılabilir.
 
 ---
 
