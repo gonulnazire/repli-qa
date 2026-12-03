@@ -26,7 +26,7 @@ import llm
 from knowledge import (
     BLOCKED_PATTERNS,
     ROUTABLE_STANCES,
-    TOPIC_INDEX,
+    STANCE_TOPIC_INDEX,
     Topic,
     detect_topic,
     matched_keywords,
@@ -82,10 +82,17 @@ def _clip_ids() -> set[str]:
 
 
 def _fallback_clip_id() -> str:
+    """Fallback klibi: `bilemedi` grubunun SON klibi.
+
+    Son klip kasitli olarak rezerve edilmistir ve `_clip_for_topic` onu
+    havuzdan cikarir. Gerekce: fallback klibi bir konunun da cevabi olursa,
+    o konunun DOGRU cevabi ile fallback `clip_id` ve `category` uzerinden
+    ayirt edilemez ve Top-1 olcumu fallback'i dogru sayar.
+    """
     clips = _clips_in_group(_FALLBACK_GROUP)
     if not clips:
         raise ValueError(f"fallback grubu bos: {_FALLBACK_GROUP}")
-    return clips[0]["id"]
+    return clips[-1]["id"]
 
 
 def _clip_for_topic(topic: Topic) -> str | None:
@@ -96,11 +103,17 @@ def _clip_for_topic(topic: Topic) -> str | None:
     "boundary value yapmali miyim") AYNI klibe duser; altin setteki `repeat`
     tipi vakalar bunun uzerine kuruludur. Rastgele secim bu olcumu
     imkansiz kilardi.
+
+    Indeks DURUS GRUBU ICINDE yereldir (`STANCE_TOPIC_INDEX`): global indeks
+    kullanildiginda ayni durustaki iki konu ayni klibe dusuyordu.
     """
     clips = _clips_in_group(topic.stance)
+    if topic.stance == _FALLBACK_GROUP:
+        # Son klip fallback icin rezerve; konu atamasina girmez.
+        clips = clips[:-1]
     if not clips:
         return None
-    return clips[TOPIC_INDEX[topic.key] % len(clips)]["id"]
+    return clips[STANCE_TOPIC_INDEX[topic.key] % len(clips)]["id"]
 
 
 def _response(clip_id: str, category: str, confidence: float, reason: str,

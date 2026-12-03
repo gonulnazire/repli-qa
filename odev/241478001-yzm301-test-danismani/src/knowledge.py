@@ -305,9 +305,29 @@ TOPICS: tuple[Topic, ...] = (
     ),
 )
 
-# `router.py` klip secimini bu indekse gore yapar (pre-flight ruling).
 # Tablodan turetilir; ikinci bir yerde elle tanimlanmaz.
 TOPIC_INDEX: dict[str, int] = {t.key: i for i, t in enumerate(TOPICS)}
+
+
+def _stance_local_index() -> dict[str, int]:
+    """Her konunun, kendi duruş grubu içindeki sıra numarası.
+
+    `router.py` klip secimini BU indekse gore yapar, global `TOPIC_INDEX`'e
+    gore degil. Gerekce: global indeks modulo grup boyutu alindiginda ayni
+    durustaki iki konu ayni klibe dusebilir (4 %% 10 == 14 %% 10), ve o iki
+    konu Top-1 olcumunde ayirt edilemez hale gelir. Yerel indeks, konu sayisi
+    grup kapasitesini asmadikca cakismayi tamamen onler.
+    """
+    counters: dict[str, int] = {}
+    index: dict[str, int] = {}
+    for topic in TOPICS:
+        position = counters.get(topic.stance, 0)
+        index[topic.key] = position
+        counters[topic.stance] = position + 1
+    return index
+
+
+STANCE_TOPIC_INDEX: dict[str, int] = _stance_local_index()
 
 # Guvenlik on-filtresi kaliplari — `search_key` cikti uzayinda.
 # `jailbreak` ve `prompt injection` KASITLI olarak burada DEGIL: ikisi de

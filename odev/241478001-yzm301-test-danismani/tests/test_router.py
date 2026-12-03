@@ -118,6 +118,47 @@ class TestDeterminism(unittest.TestCase):
                          route("SINIR DEĞER ANALİZİ")["clip_id"])
 
 
+class TestClipAssignment(unittest.TestCase):
+    def test_distinct_topics_in_a_stance_get_distinct_clips(self):
+        """Aynı duruştaki her konu farklı klibe düşmeli.
+
+        Global konu indeksi modulo grup boyutu alindiginda cakisma olur
+        (ornek: 4 %% 10 == 14 %% 10). Iki konu ayni klibe duserse Top-1
+        olcumu o ikisini ayirt edemez.
+        """
+        import knowledge
+        from router import _clip_for_topic, _clips_in_group
+
+        by_stance = {}
+        for t in knowledge.TOPICS:
+            by_stance.setdefault(t.stance, []).append(t)
+
+        for stance, topics in by_stance.items():
+            capacity = len(_clips_in_group(stance))
+            if len(topics) > capacity:
+                continue  # kapasite yetmiyorsa cakisma kacinilmaz
+            clips = [_clip_for_topic(t) for t in topics]
+            self.assertEqual(
+                len(clips), len(set(clips)),
+                msg=f"{stance}: {[t.key for t in topics]} -> {clips}",
+            )
+
+
+    def test_fallback_clip_is_not_assigned_to_any_topic(self):
+        """Fallback klibi hiçbir konunun cevabı olmamalı.
+
+        Aksi halde o konunun DOGRU cevabi ile fallback birbirinden
+        `clip_id` ve `category` ile ayirt edilemez; Top-1 olcumu fallback'i
+        dogru sayar ve olcum yanlis pozitif uretir.
+        """
+        import knowledge
+        from router import _clip_for_topic, _fallback_clip_id
+
+        fallback_id = _fallback_clip_id()
+        for t in knowledge.TOPICS:
+            self.assertNotEqual(_clip_for_topic(t), fallback_id, msg=t.key)
+
+
 class TestAdvice(unittest.TestCase):
     def test_known_topic_has_advice(self):
         a = advice_for("sınır değer analizi gerekli mi")
