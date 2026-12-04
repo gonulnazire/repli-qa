@@ -52,7 +52,7 @@ _MAX_QUERY_CHARS = 4000
 
 _HAS_LETTER_RE = re.compile(r"[0-9a-z]")
 
-# LLM katmani icin ust sinir; `.env` ile degistirilebilir.
+# LLM katmani icin ust sinir; ROUTER_TIMEOUT_MS ortam degiskeniyle degistirilebilir.
 _DEFAULT_TIMEOUT_MS = 2000
 
 _catalog_cache: dict | None = None

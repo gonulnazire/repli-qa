@@ -113,7 +113,7 @@ soru
  │                       (boş girdi, prompt injection)      │ tetiklenirse
  │                                                          ▼
  ├─ 3. knowledge.py      konu tespiti → duruş + öneri    fallback klibi
- │                       (14 konuluk ders kural tablosu)
+ │                       (16 konuluk ders kural tablosu)
  │                                │ konu bulunamadı
  │                                ▼
  ├─ 4. llm.py            opsiyonel hafif LLM katmanı ──► başarısız → fallback

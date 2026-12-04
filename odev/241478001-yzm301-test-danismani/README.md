@@ -26,21 +26,29 @@ yalnızca meta veriyi tutar, video yolları göreli (`../../examples/akademi-lab
 
 ---
 
-## Kurulum ve çalıştırma (3 komut)
+## Kurulum ve çalıştırma (2 komut)
 
 Bağımlılık yoktur — yalnızca Python standart kütüphanesi (Python 3.10+). Komutlar bu
 klasörün içinden çalıştırılır.
 
 ```bash
-# 1) Ortam şablonunu kopyala. API anahtarı ZORUNLU DEĞİL: boş bırakılırsa
-#    LLM katmanı tamamen atlanır, sistem deterministik tabloyla çalışır.
-cp .env.example .env
-
-# 2) Altın seti koş, ölçümü yap ve eval_report.md dosyasını yeniden üret.
+# 1) Altın seti koş, ölçümü yap ve eval_report.md dosyasını yeniden üret.
 python3 eval.py
 
-# 3) Birim testlerin tamamını koş (75 test).
+# 2) Birim testlerin tamamını koş (75 test).
 python3 -m unittest discover -s tests -t .
+```
+
+**API anahtarı gerekmez.** Varsayılan koşuda LLM katmanı hiç çağrılmaz; sistem
+yalnızca deterministik kural tablosuyla çalışır ve teslim bu modda ölçülmüştür.
+
+Bu teslim `.env` dosyasını **okumaz** — bağımlılık yasağı gereği `python-dotenv`
+gibi bir okuyucu yoktur, `llm.py` doğrudan `os.environ`'a bakar. `.env.example`
+bu yüzden bir şablon değil, **hangi ortam değişkenlerinin tanındığının belgesidir**.
+LLM katmanını denemek isteyen değişkeni süreç ortamında verir:
+
+```bash
+OPENROUTER_API_KEY=sk-or-v1-... python3 eval.py --use-llm
 ```
 
 Tek bir soruyu elle denemek için:
